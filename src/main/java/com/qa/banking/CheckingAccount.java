@@ -24,4 +24,9 @@ public class CheckingAccount extends BankAccount {
         System.out.println("Withdrew " + amount + " (overdraft allowed).");
     }
 
+    public String accountType(){
+        return "Checking Account with " + overdraftLimit + " overdraft limit";
+
+    }
+
 }

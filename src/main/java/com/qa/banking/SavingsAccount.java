@@ -18,4 +18,9 @@ public class SavingsAccount extends BankAccount {
 
         }
 
+        @Override
+        public String accountType(){
+            return "Savings Account with " + interestRate + "% interest";
+
+        }
 }

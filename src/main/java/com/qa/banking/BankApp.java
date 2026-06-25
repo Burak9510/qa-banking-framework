@@ -2,7 +2,7 @@ package com.qa.banking;
 
 public class BankApp {
     public static void main(String[] args) {
-    BankAccount alice = new BankAccount("Alice Smith", "ACC-001", 1000.0);
+    SavingsAccount alice = new SavingsAccount("Alice Smith", "ACC-001", 1000.0, 3.0);
 
     alice.deposit(500);
     alice.withdraw(200);
@@ -25,6 +25,10 @@ public class BankApp {
         carol.withdraw(400);   // balance goes to -300, allowed(overdraft)
         carol.withdraw(300);   // would go to -600, exceeds limit, blocked
         System.out.println("Carol's final balance: " + carol.getBalance());
+
+        System.out.println("\n=== Account Types (Abstraction) ===");
+        System.out.println(bob.accountType());
+        System.out.println(carol.accountType());
 
 }
 }

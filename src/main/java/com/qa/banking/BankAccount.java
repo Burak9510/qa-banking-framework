@@ -1,6 +1,7 @@
 package com.qa.banking;
 
-public class BankAccount {private String accountHolder;
+public abstract class BankAccount {
+    private String accountHolder;
     private String accountNumber;
     private double balance;
 
@@ -45,8 +46,12 @@ public class BankAccount {private String accountHolder;
         return accountNumber;
     }
 
+    public abstract String accountType();
+
     protected void setBalance(double newBalance){
         this.balance = newBalance;
 
     }
+
+
 }
