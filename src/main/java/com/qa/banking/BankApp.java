@@ -19,5 +19,12 @@ public class BankApp {
 
          System.out.println("Bob's final balance: " + bob.getBalance());
 
+        System.out.println("\n=== Checking Account Test ===");
+
+        CheckingAccount carol = new CheckingAccount("Carol White", "CHK-001", 100.0, 500.0);
+        carol.withdraw(400);   // balance goes to -300, allowed(overdraft)
+        carol.withdraw(300);   // would go to -600, exceeds limit, blocked
+        System.out.println("Carol's final balance: " + carol.getBalance());
+
 }
 }

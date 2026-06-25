@@ -19,6 +19,7 @@ public class BankAccount {private String accountHolder;
         System.out.println("Deposited " + amount + ". New balance: " + balance);
     }
 
+
     public void withdraw(double amount) {
         if (amount <= 0) {
             System.out.println("Error: withdraw amount must be positive.");
@@ -42,5 +43,10 @@ public class BankAccount {private String accountHolder;
 
     public String getAccountNumber() {
         return accountNumber;
+    }
+
+    protected void setBalance(double newBalance){
+        this.balance = newBalance;
+
     }
 }
