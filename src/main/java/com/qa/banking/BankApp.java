@@ -30,5 +30,25 @@ public class BankApp {
         System.out.println(bob.accountType());
         System.out.println(carol.accountType());
 
+        System.out.println("\n======== BANK =======");
+        Bank myBank = new Bank();
+        myBank.addAccount(alice);
+        myBank.addAccount(bob);
+        myBank.addAccount(carol);
+        myBank.addAccount(bob);
+
+        myBank.listAllAccounts();
+
+        System.out.println("\n=== Find by Account Number ===");
+        BankAccount result = myBank.findAccount("SAV-001");
+
+        if (result != null){
+            System.out.println("Found: " + result.getAccountHolder() + " | Balance: " + result.getBalance());
+        }
+        myBank.findAccount("XXX-999");
+
+
+
+
 }
 }
