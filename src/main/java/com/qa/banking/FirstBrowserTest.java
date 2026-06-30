@@ -8,8 +8,15 @@ public class FirstBrowserTest {
     public static void main(String[] args) {
 
         WebDriver driver = new ChromeDriver();
-        driver.get("https://www.google.com");
-        System.out.println("Page title is: " + driver.getTitle());
+        driver.get("https://parabank.parasoft.com/parabank/index.htm");
+        String title = driver.getTitle();
+        System.out.println("Page title is: " + title);
+
+        if(title.contains("ParaBank")){
+            System.out.println("PASS: We are on the ParaBank page.");
+        }else {
+            System.out.println("FAIL:Unexpected page.");
+        }
         driver.quit();
     }
 }
